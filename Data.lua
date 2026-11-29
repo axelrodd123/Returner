@@ -4,11 +4,18 @@
 
 Returner_Data = {
     metadata = {
-        generated_at = "2026-11-27T16:26:13Z",
+        generated_at = "2026-11-29T15:20:55Z",
         source       = "Blizzard WoW News RSS",
         count        = 40,
     },
     items = {
+        {
+            timestamp = 1795880634,
+            title     = "Dire Maul Tribute Chest Rewards Reduced When Resetting Bosses in WoW: Forever",
+            body      = "In WoW: Forever, the Dire Maul Tribute run has changed, with the Tribute Chest dropping less loot for specific actions during the run. Continue reading »",
+            url       = "https://www.wowhead.com/news=383989/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever",
+            category  = "news",
+        },
         {
             timestamp = 1795791600,
             title     = "Save Up To 60% and Earn In-Game Goodies with the Gear Store Black Friday Sale",
@@ -281,13 +288,6 @@ Returner_Data = {
             body      = "New Winter Veil music has been added on the Patch 12.1.7 PTR. Continue reading »",
             url       = "https://www.wowhead.com/news=383922/new-winter-veil-music-on-patch-12-1-7-ptr-references-winter-veil-mini-game",
             category  = "patch",
-        },
-        {
-            timestamp = 1795147380,
-            title     = "Ret Paladin Bug Fix and Seed Hybridizer Available Again - WoW: Forever Hotfixes for November 19th",
-            body      = "Blizzard has posted hotfixes for today, which includes a Ret Paladin bug fix and making the Seed Hybridizer available again! Continue reading »",
-            url       = "https://www.wowhead.com/news=383939/ret-paladin-bug-fix-and-seed-hybridizer-available-again-wow-forever-hotfixes-for",
-            category  = "hotfix",
         },
     },
 }
