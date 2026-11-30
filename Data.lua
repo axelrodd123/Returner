@@ -4,11 +4,32 @@
 
 Returner_Data = {
     metadata = {
-        generated_at = "2026-11-29T15:20:55Z",
+        generated_at = "2026-11-30T18:51:04Z",
         source       = "Blizzard WoW News RSS",
         count        = 40,
     },
     items = {
+        {
+            timestamp = 1796063667,
+            title     = "New Talebound Teaser Trailer for Patch 12.1.7",
+            body      = "Check out the teaser trailer for Talebound, a new Roguelite experience coming tomorrow to World of Warcraft with Patch 12.1.7! Continue reading »",
+            url       = "https://www.wowhead.com/news=384020/new-talebound-teaser-trailer-for-patch-12-1-7",
+            category  = "patch",
+        },
+        {
+            timestamp = 1796062730,
+            title     = "WoW: Forever PTR Added to Battle.Net Launcher",
+            body      = "The WoW: Forever PTR has now been added to the Battle.net Catalog, indicating that a preview of the next content update may be coming soon! Continue reading »",
+            url       = "https://www.wowhead.com/news=384019/wow-forever-ptr-added-to-battle-net-launcher",
+            category  = "patch",
+        },
+        {
+            timestamp = 1796050800,
+            title     = "Black Friday Sale Goodies: Review of Gear Store Merch for the Holidays",
+            body      = "Looking to do some early holiday shopping? Black Friday and Cyber Monday are some of the best ways to do it - check out our reviews of some popular Blizzard Gear Store goodies! Continue reading »",
+            url       = "https://www.wowhead.com/news=383263/black-friday-sale-goodies-review-of-gear-store-merch-for-the-holidays",
+            category  = "event",
+        },
         {
             timestamp = 1795880634,
             title     = "Dire Maul Tribute Chest Rewards Reduced When Resetting Bosses in WoW: Forever",
@@ -266,27 +287,6 @@ Returner_Data = {
             title     = "[UPDATED] All Skyborne Now Get Discount for Mounts Regardless of Reputation in WoW: Forever",
             body      = "All Skyborne now get a 10% discount on mounts in WoW: Forever, regardless of reputation. Continue reading »",
             url       = "https://www.wowhead.com/news=383940/skyborne-now-get-reputation-discount-for-mounts-in-wow-forever-but-youll-need-a",
-            category  = "patch",
-        },
-        {
-            timestamp = 1795190400,
-            title     = "Unlock a Dungeon Shortcut in WoW: Forever with the Compound Key",
-            body      = "Completing a quest in one of the new WoW: Forever dungeons will make future runs go a bit smoother: you'll gain a key to unlock doors leading to a final boss shortcut! Continue reading »",
-            url       = "https://www.wowhead.com/news=383890/unlock-a-dungeon-shortcut-in-wow-forever-with-the-compound-key",
-            category  = "news",
-        },
-        {
-            timestamp = 1795186800,
-            title     = "Every Quest for Level 30 to 40 Dungeons in WoW: Forever",
-            body      = "Here are all the quests for the level 30 to 40 dungeons to help you level faster in WoW: Forever! Continue reading »",
-            url       = "https://www.wowhead.com/news=383933/every-quest-for-level-30-to-40-dungeons-in-wow-forever",
-            category  = "news",
-        },
-        {
-            timestamp = 1795183200,
-            title     = "New Winter Veil Music on Patch 12.1.7 PTR References \"Winter Veil Mini-Game\"",
-            body      = "New Winter Veil music has been added on the Patch 12.1.7 PTR. Continue reading »",
-            url       = "https://www.wowhead.com/news=383922/new-winter-veil-music-on-patch-12-1-7-ptr-references-winter-veil-mini-game",
             category  = "patch",
         },
     },
