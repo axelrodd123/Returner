@@ -4,11 +4,32 @@
 
 Returner_Data = {
     metadata = {
-        generated_at = "2026-12-05T15:25:34Z",
+        generated_at = "2026-12-06T15:27:56Z",
         source       = "Blizzard WoW News RSS",
         count        = 40,
     },
     items = {
+        {
+            timestamp = 1796569200,
+            title     = "Weapon Models in Patch 12.2: Azerite, Void, and Legendary",
+            body      = "We've datamined the weapon models from Patch 12.2, and from open-world to raid, there are azerite themes, void everywhere, and of course the legendary dagger. Continue reading »",
+            url       = "https://www.wowhead.com/news=384111/weapon-models-in-patch-12-2-azerite-void-and-legendary",
+            category  = "patch",
+        },
+        {
+            timestamp = 1796497200,
+            title     = "Winter Veil Decor Available Now Ahead of Holiday",
+            body      = "Looking for a little festive cheer? Some of the upcoming Winter Veil decor is available now from Neighborhood vendors! Continue reading »",
+            url       = "https://www.wowhead.com/news=384103/winter-veil-decor-available-now-ahead-of-holiday",
+            category  = "event",
+        },
+        {
+            timestamp = 1796490000,
+            title     = "Discover the Shapers' Terrace: New Dungeon in WoW: Forever",
+            body      = "The Shapers' Terrace is a new dungeon that challenges players in the Level 57-60 bracket in WoW: Forever - take a look at the quests and rewards you'll find inside! Continue reading »",
+            url       = "https://www.wowhead.com/news=384058/discover-the-shapers-terrace-new-dungeon-in-wow-forever",
+            category  = "news",
+        },
         {
             timestamp = 1796482800,
             title     = "All Returning PvP Elite Transmog Sets on Patch 12.2 PTR",
@@ -267,27 +288,6 @@ Returner_Data = {
             body      = "Blizzard has posted hotfixes for today, which includes many fixes for bugs introduced in Patch 12.1.7. Continue reading »",
             url       = "https://www.wowhead.com/news=384059/bug-fixes-for-disconnects-tank-stats-and-runeforge-patch-12-1-7-hotfixes-for",
             category  = "hotfix",
-        },
-        {
-            timestamp = 1796261647,
-            title     = "Omnium Folio Reportedly Pulling Mobs Out of Combat with Patch 12.1.7",
-            body      = "According to multiple reports, the Omnium Folio is once again pulling mobs out of combat. Continue reading »",
-            url       = "https://www.wowhead.com/news=384057/omnium-folio-reportedly-pulling-mobs-out-of-combat-with-patch-12-1-7",
-            category  = "patch",
-        },
-        {
-            timestamp = 1796250382,
-            title     = "Season 3 Mythic+ Dungeon Testing Starts Tomorrow",
-            body      = "Blizzard has announced that Season 3 Mythic+ dungeon testing starts tomorrow with changes to returning dungeons!gi Continue reading »",
-            url       = "https://www.wowhead.com/news=384054/season-3-mythic-dungeon-testing-starts-tomorrow",
-            category  = "patch",
-        },
-        {
-            timestamp = 1796248289,
-            title     = "Lunar New Year 2027 Mount and Pets Datamined",
-            body      = "The mount and pet for the 2027 Lunar New Year have been datamined and the summon animation for the mount includes a surprise. Continue reading »",
-            url       = "https://www.wowhead.com/news=384053/lunar-new-year-2027-mount-and-pets-datamined",
-            category  = "news",
         },
     },
 }
