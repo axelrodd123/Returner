@@ -4,11 +4,53 @@
 
 Returner_Data = {
     metadata = {
-        generated_at = "2026-12-06T15:27:56Z",
+        generated_at = "2026-12-07T18:54:37Z",
         source       = "Blizzard WoW News RSS",
         count        = 40,
     },
     items = {
+        {
+            timestamp = 1796666756,
+            title     = "Watch the WoW: Forever Short Story, “The Road to Eternity”",
+            body      = "Blizzard released a new WoW: Forever short story, \"The Road to Eternity,\" featuring the Wild King Blackthorne. Continue reading »",
+            url       = "https://www.wowhead.com/news=384127/watch-the-wow-forever-short-story-the-road-to-eternity-world-of-warcraft",
+            category  = "news",
+        },
+        {
+            timestamp = 1796666516,
+            title     = "BlizzCon Returns on November 18th and 19th, 2028",
+            body      = "BlizzCon is returning on November 18th and 19th, 2028! Continue reading »",
+            url       = "https://www.wowhead.com/news=384126/blizzcon-returns-on-november-18th-and-19th-2028",
+            category  = "news",
+        },
+        {
+            timestamp = 1796659200,
+            title     = "How Consumables Stack in WoW: Forever",
+            body      = "In WoW: Forever consumables can be a little bit more complex than just buying a couple of Flasks and a stack of potions before a raid. Take a look at what does and doesn't stack! Continue reading »",
+            url       = "https://www.wowhead.com/news=384115/how-consumables-stack-in-wow-forever",
+            category  = "news",
+        },
+        {
+            timestamp = 1796655600,
+            title     = "New Timewalking Vendor Decor Coming in Patch 12.2 for WoD and Legion",
+            body      = "Warlords of Draenor and Legion aren't included in this round of Turbulent Timeways, but they're still getting new decor as of Patch 12.2. Continue reading »",
+            url       = "https://www.wowhead.com/news=384104/new-timewalking-vendor-decor-coming-in-patch-12-2-for-wod-and-legion",
+            category  = "patch",
+        },
+        {
+            timestamp = 1796602016,
+            title     = "Removed and Hidden Talents Can Be Activated on WoW: Forever According to Dave on Dev YouTube Video",
+            body      = "According to a video on Dave on Dev's YouTube channel, you can still activate some old, removed talents using a macro in WoW: Forever. Continue reading »",
+            url       = "https://www.wowhead.com/news=384119/removed-and-hidden-talents-can-be-activated-on-wow-forever-according-to-dave-on",
+            category  = "news",
+        },
+        {
+            timestamp = 1796583600,
+            title     = "New Knight Armor Sets Coming in Patch 12.2",
+            body      = "New Filigreed Knight sets have been discovered on the Patch 12.2 PTR, with full ensembles and matching weapons! Continue reading »",
+            url       = "https://www.wowhead.com/news=384107/new-knight-armor-sets-coming-in-patch-12-2",
+            category  = "patch",
+        },
         {
             timestamp = 1796569200,
             title     = "Weapon Models in Patch 12.2: Azerite, Void, and Legendary",
@@ -246,48 +288,6 @@ Returner_Data = {
             body      = "The Patch 12.2 PTR development notes have been released and include updates for many classes! Continue reading »",
             url       = "https://www.wowhead.com/news=384070/midnight-season-3-class-changes-patch-12-2-ptr-development-notes",
             category  = "patch",
-        },
-        {
-            timestamp = 1796321498,
-            title     = "Midnight Season 3 Tier Set Bonuses Revealed",
-            body      = "The Midnight Season 3 Tier Set Bonuses have been revealed! Continue reading »",
-            url       = "https://www.wowhead.com/news=384069/midnight-season-3-tier-set-bonuses-revealed",
-            category  = "patch",
-        },
-        {
-            timestamp = 1796321264,
-            title     = "Fury of the Sunwell Patch Announced for TBC Anniversary",
-            body      = "Blizzard has announced the release date for the Fury of the Sunwell patch in TBC Anniversary, with the release of Sunwell Plateau! Continue reading »",
-            url       = "https://www.wowhead.com/news=384068/fury-of-the-sunwell-patch-announced-for-tbc-anniversary",
-            category  = "patch",
-        },
-        {
-            timestamp = 1796320951,
-            title     = "Blizzard Confirms Reputation Locked Bosses in New WoW: Forever Raid",
-            body      = "Lead Encounter Designer Michael Nuthals has confirmed that it will probably take more than a week to unlock the door to the final raid bosses in the Barrow Deeps raid. Continue reading »",
-            url       = "https://www.wowhead.com/news=384066/blizzard-confirms-reputation-locked-bosses-in-new-wow-forever-raid",
-            category  = "news",
-        },
-        {
-            timestamp = 1796317560,
-            title     = "WoW: Forever Podcast Episode 9: Get Ready for Raiding",
-            body      = "The latest episode of the WoW: Forever podcast has been released, covering everything about raids! Continue reading »",
-            url       = "https://www.wowhead.com/news=384064/wow-forever-podcast-episode-9-get-ready-for-raiding",
-            category  = "news",
-        },
-        {
-            timestamp = 1796310000,
-            title     = "Break Into Alcaz Prison: New Dungeon in WoW: Forever",
-            body      = "Alcaz Prison is a new dungeon that challenges players in the Level 48-53 bracket in WoW: Forever - take a look at the quests and rewards you'll find inside! Continue reading »",
-            url       = "https://www.wowhead.com/news=384055/break-into-alcaz-prison-new-dungeon-in-wow-forever",
-            category  = "news",
-        },
-        {
-            timestamp = 1796265636,
-            title     = "Bug Fixes for Disconnects, Tank Stats & Runeforge - Patch 12.1.7 Hotfixes for December 2nd",
-            body      = "Blizzard has posted hotfixes for today, which includes many fixes for bugs introduced in Patch 12.1.7. Continue reading »",
-            url       = "https://www.wowhead.com/news=384059/bug-fixes-for-disconnects-tank-stats-and-runeforge-patch-12-1-7-hotfixes-for",
-            category  = "hotfix",
         },
     },
 }
