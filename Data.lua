@@ -4,11 +4,25 @@
 
 Returner_Data = {
     metadata = {
-        generated_at = "2026-12-12T21:53:11Z",
+        generated_at = "2026-12-13T21:10:13Z",
         source       = "Blizzard WoW News RSS",
         count        = 40,
     },
     items = {
+        {
+            timestamp = 1797188400,
+            title     = "Fun, but Needs Tweaks: Holy Paladin Patch 12.2 Tier Set Review",
+            body      = "With the 12.2 PTR, our writers have taken a look at their upcoming Tier Sets for the final major content patch of Midnight. Our Holy Paladin expert, Clarius, dives into the details about the design and implementation of the Stand of the Wrathful Judicator. Continue reading »",
+            url       = "https://www.wowhead.com/news=384215/fun-but-needs-tweaks-holy-paladin-patch-12-2-tier-set-review",
+            category  = "patch",
+        },
+        {
+            timestamp = 1797174000,
+            title     = "Strong, but Not Rotationally Impactful: Devourer Demon Hunter Patch 12.2 Tier Set Review",
+            body      = "With the 12.2 PTR, our writers have taken a look at their upcoming Tier Sets for the final major content patch of Midnight. Our Devourer Demon Hunter expert, VooDooSaurus, dives into the details about the design and implementation of the Dance of the Shivarra. Continue reading »",
+            url       = "https://www.wowhead.com/news=384214/strong-but-not-rotationally-impactful-devourer-demon-hunter-patch-12-2-tier-set",
+            category  = "patch",
+        },
         {
             timestamp = 1797102000,
             title     = "Interesting, but Bugged: Unholy Death Knight Patch 12.2 Tier Set Review",
@@ -274,20 +288,6 @@ Returner_Data = {
             body      = "Players can now skin mobs above level 60 in WoW: Forever, including the Beast in Upper Blackrock Spire. Continue reading »",
             url       = "https://www.wowhead.com/news=384157/players-can-now-skin-mobs-above-level-60-in-wow-forever",
             category  = "news",
-        },
-        {
-            timestamp = 1796832000,
-            title     = "New Auction House Filter in Patch 12.2 Makes for Easier Searches",
-            body      = "In Patch 12.2, players can search the auction house for specific stats, making it easier to buy the things that you want! Continue reading »",
-            url       = "https://www.wowhead.com/news=384151/new-auction-house-filter-in-patch-12-2-makes-for-easier-searches",
-            category  = "patch",
-        },
-        {
-            timestamp = 1796830800,
-            title     = "Darkmoon Decks Become Available Today Before Raids Open",
-            body      = "Blizzard has announced that Darkmoon Decks will be available before the raids open today! Continue reading »",
-            url       = "https://www.wowhead.com/news=384158/darkmoon-decks-become-available-today-before-raids-open",
-            category  = "event",
         },
     },
 }
