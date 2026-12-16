@@ -4,11 +4,39 @@
 
 Returner_Data = {
     metadata = {
-        generated_at = "2026-12-16T02:06:17Z",
+        generated_at = "2026-12-16T16:56:03Z",
         source       = "Blizzard WoW News RSS",
         count        = 40,
     },
     items = {
+        {
+            timestamp = 1797438957,
+            title     = "Earn 12 Legacy Points from Upcoming Hardcore Legacy Achievements in WoW: Forever",
+            body      = "We've learned of 12 new Legacy achievements you can complete in the Hardcore ruleset. Continue reading »",
+            url       = "https://www.wowhead.com/news=384263/earn-12-legacy-points-from-upcoming-hardcore-legacy-achievements-in-wow-forever",
+            category  = "news",
+        },
+        {
+            timestamp = 1797436800,
+            title     = "One of the Strongest in a Long Time: Mistweaver Monk Tier Set Review for Patch 12.2",
+            body      = "With the 12.2 PTR, our writers have taken a look at their upcoming Tier Sets for the final major content patch of Midnight. Our Mistweaver Monk expert, Swirl, dives into the details about the design and implementation of the Burden of the Ox's Chosen. Continue reading »",
+            url       = "https://www.wowhead.com/news=384259/one-of-the-strongest-in-a-long-time-mistweaver-monk-tier-set-review-for-patch-12",
+            category  = "patch",
+        },
+        {
+            timestamp = 1797429600,
+            title     = "Not Much to Say About Vengeance's 2-Set, but the 4-Set is Interesting in Patch 12.2",
+            body      = "With the 12.2 PTR, our writers have taken a look at their upcoming Tier Sets for the final major content patch of Midnight. Our Vengeance Demon Hunter expert, Itamae, dives into the details about the design and implementation of the Dance of the Shivarra. Continue reading »",
+            url       = "https://www.wowhead.com/news=384257/not-much-to-say-about-vengeances-2-set-but-the-4-set-is-interesting-in-patch-12",
+            category  = "patch",
+        },
+        {
+            timestamp = 1797387282,
+            title     = "Blizzard Acknowledges Consumble Issue with WoW: Forever Raids - Almost Every Encounter Will Be Nerfed Soon",
+            body      = "Blizzard has acknowledged the consumable issue with the WoW: Forever raids and almost every encounter will have \"impactful reductions\" the health and damage. Continue reading »",
+            url       = "https://www.wowhead.com/news=384256/blizzard-acknowledges-consumble-issue-with-wow-forever-raids-almost-every",
+            category  = "news",
+        },
         {
             timestamp = 1797385832,
             title     = "Over 250 More Items Buffed in WoW: Forever Hotfixes - PvP Gear, Tier Gear & Barrow Deeps Rep Rings",
@@ -260,34 +288,6 @@ Returner_Data = {
             body      = "Josh Greenfield has announced on social media that the resource costs of many consumables will be significantly reduced soon in WoW: Forever. Continue reading »",
             url       = "https://www.wowhead.com/news=384199/josh-greenfield-announces-significantly-reduction-to-consumable-cost-coming-in",
             category  = "news",
-        },
-        {
-            timestamp = 1797013188,
-            title     = "WoW: Forever Raids, Forever Podcast, Midnight Season 3 Delves - WoW Weekly",
-            body      = "Blizzard has released a recap of the biggest WoW news this week, which includes the WoW: Forever raids, a new WoW: Forever podcast, and details about Midnight Season 3 delves. Continue reading »",
-            url       = "https://www.wowhead.com/news=384197/wow-forever-raids-forever-podcast-midnight-season-3-delves-wow-weekly",
-            category  = "patch",
-        },
-        {
-            timestamp = 1797011804,
-            title     = "Mage and Priest Shields Buffed in Latest Hotfixes for WoW: Forever",
-            body      = "With hotfixes that are now on live servers, shields from Mages and Priests have been buffed. Continue reading »",
-            url       = "https://www.wowhead.com/news=384196/mage-and-priest-shields-buffed-in-latest-hotfixes",
-            category  = "hotfix",
-        },
-        {
-            timestamp = 1797004800,
-            title     = "New Reusable Augment in Patch 12.2 Costs 100k Gold",
-            body      = "On the Patch 12.2 PTR, a new reusable augment rune is available at Renown 15 with the new faction and costs 100k gold. Continue reading »",
-            url       = "https://www.wowhead.com/news=384162/new-reusable-augment-in-patch-12-2-costs-100k-gold",
-            category  = "patch",
-        },
-        {
-            timestamp = 1797000523,
-            title     = "Text to Speech Now Playing Through Dialogue Sound Channel in Patch 12.1.7",
-            body      = "Text to Speech now plays through the Dialogue sound channel in Patch 12.1.7. Continue reading »",
-            url       = "https://www.wowhead.com/news=384195/text-to-speech-now-playing-through-dialogue-sound-channel-in-patch-12-1-7",
-            category  = "patch",
         },
     },
 }
