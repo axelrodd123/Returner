@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.222 (2026-12-19)
+- Auto-updated news data from Blizzard WoW RSS feed
+
+
 ## 1.0.221 (2026-12-18)
 - Auto-updated news data from Blizzard WoW RSS feed
 
