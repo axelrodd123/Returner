@@ -4,11 +4,25 @@
 
 Returner_Data = {
     metadata = {
-        generated_at = "2026-12-19T11:44:46Z",
+        generated_at = "2026-12-20T11:52:34Z",
         source       = "Blizzard WoW News RSS",
         count        = 40,
     },
     items = {
+        {
+            timestamp = 1797706800,
+            title     = "Naga, Titan, and Kirin Tor Decor Available with Four New Endeavors in Patch 12.2",
+            body      = "Four new Endeavors are being added to the Neighborhood rotations in Patch 12.2, including Kirin Tor, Naga, and Earthen themes! Continue reading »",
+            url       = "https://www.wowhead.com/news=384231/naga-titan-and-kirin-tor-decor-available-with-four-new-endeavors-in-patch-12-2",
+            category  = "patch",
+        },
+        {
+            timestamp = 1797692400,
+            title     = "Astalor Nemesis Boss Preview on Patch 12.2 PTR",
+            body      = "Astalor is available for testing on the Patch 12.2 PTR and it's a very red encounter in a red room. Continue reading »",
+            url       = "https://www.wowhead.com/news=384175/astalor-nemesis-boss-preview-on-patch-12-2-ptr",
+            category  = "patch",
+        },
         {
             timestamp = 1797661465,
             title     = "Xbox Announces Warcraft Television Series in Development",
@@ -273,20 +287,6 @@ Returner_Data = {
             title     = "SD Models for Skyborne and Skyborne Druid Forms Revealed on Forever PTR",
             body      = "The Forever PTR is now available, and the SD models for Skyborne and their Druid forms have been revealed! Continue reading »",
             url       = "https://www.wowhead.com/news=384253/sd-models-for-skyborne-and-skyborne-druid-forms-revealed-on-forever-ptr",
-            category  = "patch",
-        },
-        {
-            timestamp = 1797375933,
-            title     = "Extra Potions on Extra Life in Talebound - Patch 12.1.7 Hotfixes for December 15",
-            body      = "Blizzard has posted hotfixes for today, which includes granting extra potions on extra life in Talebound and preventing players from using the Talebound Storybook mount indoors. Continue reading »",
-            url       = "https://www.wowhead.com/news=384252/extra-potions-on-extra-life-in-talebound-patch-12-2-hotfixes-for-december-15",
-            category  = "hotfix",
-        },
-        {
-            timestamp = 1797374679,
-            title     = "Play Radiant Screams with the World of Warcraft Team Tomorrow on 12.2 PTR",
-            body      = "Blizzard has announced a \"Play with the Blues\" session, where you can play Radiant Screams on the 12.2 PTR with the World of Warcraft team tomorrow! Continue reading »",
-            url       = "https://www.wowhead.com/news=384251/play-radiant-screams-with-the-world-of-warcraft-team-tomorrow-on-12-2-ptr",
             category  = "patch",
         },
     },
