@@ -4,11 +4,25 @@
 
 Returner_Data = {
     metadata = {
-        generated_at = "2026-12-20T11:52:34Z",
+        generated_at = "2026-12-21T14:44:21Z",
         source       = "Blizzard WoW News RSS",
         count        = 40,
     },
     items = {
+        {
+            timestamp = 1797793200,
+            title     = "New Health Potions and Vantus Rune Profession Recipes in Patch 12.2",
+            body      = "Patch 12.2 contains brand new recipes for Health Potions, Vantus Runes, and decor! Continue reading »",
+            url       = "https://www.wowhead.com/news=384225/new-health-potions-and-vantus-rune-profession-recipes-in-patch-12-2",
+            category  = "patch",
+        },
+        {
+            timestamp = 1797778800,
+            title     = "The Weekly Reset with Taliesin and Evitel: Forever, Eclipse, and the Upshot of Ion's Announcement",
+            body      = "Taliesin and Evitel check out the latest news for both Forever and Retail, take a look at what's coming in 12.2, and get into what Ion's announcement may mean for content and bugs going forward. Continue reading »",
+            url       = "https://www.wowhead.com/news=384269/the-weekly-reset-with-taliesin-and-evitel-forever-eclipse-and-the-upshot-of-ions",
+            category  = "news",
+        },
         {
             timestamp = 1797706800,
             title     = "Naga, Titan, and Kirin Tor Decor Available with Four New Endeavors in Patch 12.2",
@@ -274,20 +288,6 @@ Returner_Data = {
             body      = "Blizzard has acknowledged the consumable issue with the WoW: Forever raids and almost every encounter will have \"impactful reductions\" the health and damage. Continue reading »",
             url       = "https://www.wowhead.com/news=384256/blizzard-acknowledges-consumble-issue-with-wow-forever-raids-almost-every",
             category  = "news",
-        },
-        {
-            timestamp = 1797385832,
-            title     = "Over 250 More Items Buffed in WoW: Forever Hotfixes - PvP Gear, Tier Gear & Barrow Deeps Rep Rings",
-            body      = "Over 250 more items were buffed in today's hotfixes, including PvP Gear, Tier Gear & Barrow Deeps reputation rings. Continue reading »",
-            url       = "https://www.wowhead.com/news=384255/over-250-more-items-buffed-in-wow-forever-hotfixes-pvp-gear-tier-gear-and-barrow",
-            category  = "hotfix",
-        },
-        {
-            timestamp = 1797379158,
-            title     = "SD Models for Skyborne and Skyborne Druid Forms Revealed on Forever PTR",
-            body      = "The Forever PTR is now available, and the SD models for Skyborne and their Druid forms have been revealed! Continue reading »",
-            url       = "https://www.wowhead.com/news=384253/sd-models-for-skyborne-and-skyborne-druid-forms-revealed-on-forever-ptr",
-            category  = "patch",
         },
     },
 }
