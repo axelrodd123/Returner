@@ -4,11 +4,39 @@
 
 Returner_Data = {
     metadata = {
-        generated_at = "2026-12-23T13:27:35Z",
+        generated_at = "2026-12-24T13:34:37Z",
         source       = "Blizzard WoW News RSS",
         count        = 40,
     },
     items = {
+        {
+            timestamp = 1798053467,
+            title     = "All New Toys in Patch 12.2 - New Azerite Elemental Transform Toy",
+            body      = "Many toys with unique effects are being added in Patch 12.2, including a toy that allows players to turn into an Azerite Elemental! Continue reading »",
+            url       = "https://www.wowhead.com/news=384315/all-new-toys-in-patch-12-2-new-azerite-elemental-transform-toy",
+            category  = "patch",
+        },
+        {
+            timestamp = 1798041600,
+            title     = "The Best 2-Set in Years: Havoc Demon Hunter Tier Set Review for Patch 12.2",
+            body      = "With the 12.2 PTR, our writers have taken a look at their upcoming Tier Sets for the final major content patch of Midnight. Our Havoc Demon Hunter expert, Shadarek, dives into the details of the design and implementation of the Dance of the Shivarra. Continue reading »",
+            url       = "https://www.wowhead.com/news=384339/the-best-2-set-in-years-havoc-demon-hunter-tier-set-review-for-patch-12-2",
+            category  = "patch",
+        },
+        {
+            timestamp = 1798038000,
+            title     = "WoW: China Announces Recent Action Taken Against Private Servers with 40 People Arrested",
+            body      = "In a recent announcement, WoW: China has announced recent action against private servers. Continue reading »",
+            url       = "https://www.wowhead.com/news=384336/wow-china-announces-recent-action-taken-against-private-servers-with-40-people",
+            category  = "news",
+        },
+        {
+            timestamp = 1798034400,
+            title     = "Less Reliable AoE, More Waiting for Fun: Arcane Mage Tier Set Review for Patch 12.2",
+            body      = "With the 12.2 PTR, our writers have taken a look at their upcoming Tier Sets for the final major content patch of Midnight. Our Arcane Mage expert, Porom, dives into the details of the design and implementation of the Fury of the Flights. Continue reading »",
+            url       = "https://www.wowhead.com/news=384338/less-reliable-aoe-more-waiting-for-fun-arcane-mage-tier-set-review-for-patch-12",
+            category  = "patch",
+        },
         {
             timestamp = 1797986866,
             title     = "Venomous Abyss Raid Buff Now Capped in Midnight Season 2",
@@ -260,34 +288,6 @@ Returner_Data = {
             body      = "Blizzard has announced hotfixes for today, which include more mana potion drops and herbalism changes! Continue reading »",
             url       = "https://www.wowhead.com/news=384290/more-mana-potions-and-herbalism-changes-wow-forever-hotfixes-for-december-17th",
             category  = "hotfix",
-        },
-        {
-            timestamp = 1797555383,
-            title     = "Massive Buffs to Herbalism in WoW: Forever - Black Lotus from Random Flowers",
-            body      = "Herbalism has just received a massive buff in WoW: Forever, as Black Lotus is dropping from random flowers and nodes are granting more herbs! Continue reading »",
-            url       = "https://www.wowhead.com/news=384289/massive-buffs-to-herbalism-in-wow-forever-black-lotus-from-random-flowers",
-            category  = "news",
-        },
-        {
-            timestamp = 1797542290,
-            title     = "Should WoW: Forever Introduce Raid Consumable Vendors?",
-            body      = "Raids are finally here in WoW: Forever, and there's been lots of community discussion about difficulty, consumables, and what a raid should actually be. Should consumables be added to vendors to reduce the cost? Continue reading »",
-            url       = "https://www.wowhead.com/news=384227/should-wow-forever-introduce-raid-consumable-vendors",
-            category  = "news",
-        },
-        {
-            timestamp = 1797534058,
-            title     = "Previously Removed Shop Mounts Return in Blizzard's \"Build-A-Bundle\"",
-            body      = "A new World of Warcraft \"Build-a-Bundle\" is available through the in-game shop for $40 USD, containing previously removed shop mounts. Continue reading »",
-            url       = "https://www.wowhead.com/news=384283/previously-removed-shop-mounts-return-in-blizzards-build-a-bundle",
-            category  = "patch",
-        },
-        {
-            timestamp = 1797531752,
-            title     = "World of Warcraft Holiday Sale on Battle.net Shop - Midnight 50% Off",
-            body      = "It's time for the World of Warcraft Holiday sale on the Battle.net Shop. Many items, including the Midnight expansion, are 50% off! Continue reading »",
-            url       = "https://www.wowhead.com/news=384282/world-of-warcraft-holiday-sale-on-battle-net-shop-midnight-50-off",
-            category  = "event",
         },
     },
 }
