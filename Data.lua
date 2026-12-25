@@ -4,11 +4,25 @@
 
 Returner_Data = {
     metadata = {
-        generated_at = "2026-12-24T13:34:37Z",
+        generated_at = "2026-12-25T13:25:52Z",
         source       = "Blizzard WoW News RSS",
         count        = 40,
     },
     items = {
+        {
+            timestamp = 1798142400,
+            title     = "Prot Paladins' Tier is Simple but Strong in Patch 12.2",
+            body      = "With the 12.2 PTR, our writers have taken a look at their upcoming Tier Sets for the final major content patch of Midnight. Our Protection Paladin expert, Pumps, dives into the details of the design and implementation of the Stand of the Wrathful Judicator. Continue reading »",
+            url       = "https://www.wowhead.com/news=384346/prot-paladins-tier-is-simple-but-strong-in-patch-12-2",
+            category  = "patch",
+        },
+        {
+            timestamp = 1798124400,
+            title     = "Set Bonuses Add Nothing Defensively for a Tank: Guardian Druid Tier Set Review for Patch 12.2",
+            body      = "With the 12.2 PTR, our writers have taken a look at their upcoming Tier Sets for the final major content patch of Midnight. Our Guardian Druid expert, Pumps, dives into the details of the design and implementation of the Raiment of Elune's Chosen. Continue reading »",
+            url       = "https://www.wowhead.com/news=384345/set-bonuses-add-nothing-defensively-for-a-tank-guardian-druid-tier-set-review",
+            category  = "patch",
+        },
         {
             timestamp = 1798053467,
             title     = "All New Toys in Patch 12.2 - New Azerite Elemental Transform Toy",
@@ -274,20 +288,6 @@ Returner_Data = {
             body      = "Blizzard recently posted massive nerfs for Hyjal Summit, but they didn't apply any nerfs to Elder Minderel in the game. Edit: This has now been fixed. Continue reading »",
             url       = "https://www.wowhead.com/news=384294/elder-minderel-in-hyjal-summit-didnt-get-nerfed-after-all",
             category  = "news",
-        },
-        {
-            timestamp = 1797606000,
-            title     = "Everything About Warcraft Logs - The PULL 10 Podcast Featuring Vel and Emallson",
-            body      = "In the 13th episode of the PULL 10 podcast, Joardee is joined by special guests Emallson and Vel from Warcraft Logs! Continue reading »",
-            url       = "https://www.wowhead.com/news=384286/everything-about-warcraft-logs-the-pull-10-podcast-featuring-vel-and-emallson",
-            category  = "news",
-        },
-        {
-            timestamp = 1797556700,
-            title     = "More Mana Potions and Herbalism Changes - WoW: Forever Hotfixes for December 17th",
-            body      = "Blizzard has announced hotfixes for today, which include more mana potion drops and herbalism changes! Continue reading »",
-            url       = "https://www.wowhead.com/news=384290/more-mana-potions-and-herbalism-changes-wow-forever-hotfixes-for-december-17th",
-            category  = "hotfix",
         },
     },
 }
