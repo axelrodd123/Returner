@@ -4,11 +4,18 @@
 
 Returner_Data = {
     metadata = {
-        generated_at = "2026-12-25T13:25:52Z",
+        generated_at = "2026-12-26T12:44:14Z",
         source       = "Blizzard WoW News RSS",
         count        = 40,
     },
     items = {
+        {
+            timestamp = 1798210800,
+            title     = "Prey Questline Rewards Blood Elf Racial Customization in Patch 12.2",
+            body      = "Players who complete Astalor's questline in Patch 12.2 will receive a new glyph that changes the color of Blood Elf's Arcane Torrent to red! Continue reading »",
+            url       = "https://www.wowhead.com/news=384314/prey-questline-rewards-blood-elf-racial-customization-in-patch-12-2",
+            category  = "patch",
+        },
         {
             timestamp = 1798142400,
             title     = "Prot Paladins' Tier is Simple but Strong in Patch 12.2",
@@ -281,13 +288,6 @@ Returner_Data = {
             body      = "With the 12.2 PTR, our writers have taken a look at their upcoming Tier Sets for the final major content patch of Midnight. Our Elemental Shaman expert, HawkCorrigan, dives into the details of the design and implementation of the Echoes of the Radiant Song. Continue reading »",
             url       = "https://www.wowhead.com/news=384293/boring-uninspired-and-just-plain-weak-elemental-shaman-tier-set-review-for-patch",
             category  = "patch",
-        },
-        {
-            timestamp = 1797609205,
-            title     = "Elder Minderel in Hyjal Summit Didn't Get Nerfed in WoW: Forever",
-            body      = "Blizzard recently posted massive nerfs for Hyjal Summit, but they didn't apply any nerfs to Elder Minderel in the game. Edit: This has now been fixed. Continue reading »",
-            url       = "https://www.wowhead.com/news=384294/elder-minderel-in-hyjal-summit-didnt-get-nerfed-after-all",
-            category  = "news",
         },
     },
 }
