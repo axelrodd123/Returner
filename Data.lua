@@ -4,11 +4,18 @@
 
 Returner_Data = {
     metadata = {
-        generated_at = "2026-12-26T12:44:14Z",
+        generated_at = "2026-12-28T16:00:16Z",
         source       = "Blizzard WoW News RSS",
         count        = 40,
     },
     items = {
+        {
+            timestamp = 1798470000,
+            title     = "New Patch 12.2 Item Teases Possible Delve Set Bonus",
+            body      = "A new item discovered on the Patch 12.2 PTR may imply that a new open-world delve set is coming! Continue reading »",
+            url       = "https://www.wowhead.com/news=384332/new-patch-12-2-item-teases-possible-delve-set-bonus",
+            category  = "patch",
+        },
         {
             timestamp = 1798210800,
             title     = "Prey Questline Rewards Blood Elf Racial Customization in Patch 12.2",
@@ -280,13 +287,6 @@ Returner_Data = {
             title     = "A Step in the Right Direction: Protection Warrior Tier Set Review for Patch 12.2",
             body      = "With the 12.2 PTR, our writers have taken a look at their upcoming Tier Sets for the final major content patch of Midnight. Our Protection Warrior expert, Reholy, dives into the details of the design and implementation of the Apex of Slaughter. Continue reading »",
             url       = "https://www.wowhead.com/news=384292/a-step-in-the-right-direction-protection-warrior-tier-set-review-for-patch-12-2",
-            category  = "patch",
-        },
-        {
-            timestamp = 1797609600,
-            title     = "Boring, Uninspired, and Just Plain Weak: Elemental Shaman Tier Set Review for Patch 12.2",
-            body      = "With the 12.2 PTR, our writers have taken a look at their upcoming Tier Sets for the final major content patch of Midnight. Our Elemental Shaman expert, HawkCorrigan, dives into the details of the design and implementation of the Echoes of the Radiant Song. Continue reading »",
-            url       = "https://www.wowhead.com/news=384293/boring-uninspired-and-just-plain-weak-elemental-shaman-tier-set-review-for-patch",
             category  = "patch",
         },
     },
