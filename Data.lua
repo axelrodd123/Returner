@@ -4,11 +4,18 @@
 
 Returner_Data = {
     metadata = {
-        generated_at = "2026-12-28T16:00:16Z",
+        generated_at = "2026-12-30T13:55:52Z",
         source       = "Blizzard WoW News RSS",
         count        = 40,
     },
     items = {
+        {
+            timestamp = 1798569311,
+            title     = "All New Battle Pets in Patch 12.2: Eclipse",
+            body      = "Here are all the new battle pets coming in Patch 12.2! Continue reading »",
+            url       = "https://www.wowhead.com/news=384334/all-new-battle-pets-in-patch-12-2-eclipse",
+            category  = "patch",
+        },
         {
             timestamp = 1798470000,
             title     = "New Patch 12.2 Item Teases Possible Delve Set Bonus",
@@ -280,13 +287,6 @@ Returner_Data = {
             title     = "WoW: Forever Hardcore Ruleset, Midnight Season 2 Wrap-Up, Eclipse Update - WoW Weekly Recap",
             body      = "Blizzard has recapped some of the important WoW news this week, including the release date of WoW: Forever Hardcore, Patch 12.2 being delayed, and more! Continue reading »",
             url       = "https://www.wowhead.com/news=384299/wow-forever-hardcore-ruleset-midnight-season-2-wrap-up-eclipse-update-wow-weekly",
-            category  = "patch",
-        },
-        {
-            timestamp = 1797613200,
-            title     = "A Step in the Right Direction: Protection Warrior Tier Set Review for Patch 12.2",
-            body      = "With the 12.2 PTR, our writers have taken a look at their upcoming Tier Sets for the final major content patch of Midnight. Our Protection Warrior expert, Reholy, dives into the details of the design and implementation of the Apex of Slaughter. Continue reading »",
-            url       = "https://www.wowhead.com/news=384292/a-step-in-the-right-direction-protection-warrior-tier-set-review-for-patch-12-2",
             category  = "patch",
         },
     },
