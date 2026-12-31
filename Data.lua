@@ -4,11 +4,25 @@
 
 Returner_Data = {
     metadata = {
-        generated_at = "2026-12-30T13:55:52Z",
+        generated_at = "2026-12-31T14:10:20Z",
         source       = "Blizzard WoW News RSS",
         count        = 40,
     },
     items = {
+        {
+            timestamp = 1798669852,
+            title     = "New \"Raid Prep\" Browser Game Raises Concerns About the Future of Encounter Testing",
+            body      = "A new \"raid prep\" tool has appeared for the Xal'atath encounter in Patch 12.2, but players may not immediately realize why it's not as accurate or useful as it initially appears. Continue reading »",
+            url       = "https://www.wowhead.com/news=384365/new-raid-prep-browser-game-raises-concerns-about-the-future-of-encounter-testing",
+            category  = "patch",
+        },
+        {
+            timestamp = 1798656019,
+            title     = "PvP Journey Track Preview in Patch 12.2 - Legacy Elite Sets, Twilight Gladiator's Transmog",
+            body      = "Players can progress a new PvP Journey Track in Patch 12.2 to earn legacy Elite PvP sets and other rewards! Continue reading »",
+            url       = "https://www.wowhead.com/news=384361/pvp-journey-track-preview-in-patch-12-2-legacy-elite-sets-twilight-gladiators",
+            category  = "patch",
+        },
         {
             timestamp = 1798569311,
             title     = "All New Battle Pets in Patch 12.2: Eclipse",
@@ -274,20 +288,6 @@ Returner_Data = {
             body      = "Blizzard announced that Campfire buffs are no longer lost when receiving a similar class buff, and will return if the buff is removed. Continue reading »",
             url       = "https://www.wowhead.com/news=384302/campfire-buffs-no-longer-lost-when-receiving-similar-buff",
             category  = "news",
-        },
-        {
-            timestamp = 1797617769,
-            title     = "New Dinosaur Mount and Pet in January 2027 Trading Post Preview",
-            body      = "Here's a preview of the January 2027 Trading Post, which includes a dinosaur mount and pet! Continue reading »",
-            url       = "https://www.wowhead.com/news=384300/new-dinosaur-mount-and-pet-in-january-2027-trading-post-preview",
-            category  = "news",
-        },
-        {
-            timestamp = 1797617360,
-            title     = "WoW: Forever Hardcore Ruleset, Midnight Season 2 Wrap-Up, Eclipse Update - WoW Weekly Recap",
-            body      = "Blizzard has recapped some of the important WoW news this week, including the release date of WoW: Forever Hardcore, Patch 12.2 being delayed, and more! Continue reading »",
-            url       = "https://www.wowhead.com/news=384299/wow-forever-hardcore-ruleset-midnight-season-2-wrap-up-eclipse-update-wow-weekly",
-            category  = "patch",
         },
     },
 }
