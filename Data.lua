@@ -4,11 +4,25 @@
 
 Returner_Data = {
     metadata = {
-        generated_at = "2026-12-31T14:10:20Z",
+        generated_at = "2027-01-01T14:45:41Z",
         source       = "Blizzard WoW News RSS",
         count        = 40,
     },
     items = {
+        {
+            timestamp = 1798790475,
+            title     = "January 2027 Trading Post Rewards - Skeletal Raptor and Dinosaur Mounts",
+            body      = "Happy New Year! 2027 begins with a brand-new World of Warcraft Trading Post featuring dinosaur and skeletal raptor mounts. Continue reading »",
+            url       = "https://www.wowhead.com/news=384372/january-2027-trading-post-rewards-skeletal-raptor-and-dinosaur-mounts",
+            category  = "news",
+        },
+        {
+            timestamp = 1798743867,
+            title     = "Love is in the Air Themed Decor Available in Patch 12.2",
+            body      = "Love is in the Air looks to be getting a ton of themed decor in Patch 12.2, from Lovely-themed furniture to outdoor foliage! Continue reading »",
+            url       = "https://www.wowhead.com/news=384367/love-is-in-the-air-themed-decor-available-in-patch-12-2",
+            category  = "patch",
+        },
         {
             timestamp = 1798669852,
             title     = "New \"Raid Prep\" Browser Game Raises Concerns About the Future of Encounter Testing",
@@ -273,20 +287,6 @@ Returner_Data = {
             title     = "Another Secret Quest Chain Discovered in WoW: Forever",
             body      = "The Secret Finding Discord has discovered another secret quest chain in WoW: Forever, this time leading players into the Barrow Deeps for an all-new Glaive! Continue reading »",
             url       = "https://www.wowhead.com/news=384301/another-secret-quest-chain-discovered-in-wow-forever",
-            category  = "news",
-        },
-        {
-            timestamp = 1797620988,
-            title     = "[FIXED] NA Auction House Suddenly Disabled in WoW: Forever",
-            body      = "The Auction House is currently closed on NA servers in WoW: Forever and players are unable to purchase or sell items. Continue reading »",
-            url       = "https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever",
-            category  = "news",
-        },
-        {
-            timestamp = 1797618758,
-            title     = "Campfire Buffs No Longer Lost When Receiving Similar Buff in WoW: Forever",
-            body      = "Blizzard announced that Campfire buffs are no longer lost when receiving a similar class buff, and will return if the buff is removed. Continue reading »",
-            url       = "https://www.wowhead.com/news=384302/campfire-buffs-no-longer-lost-when-receiving-similar-buff",
             category  = "news",
         },
     },
